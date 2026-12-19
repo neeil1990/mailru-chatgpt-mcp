@@ -67,6 +67,17 @@ MAILRU_APP_PASSWORD=your-mailru-app-password
    - **Working directory:** папку проекта.
 4. Сохраните конфигурацию и перезапустите ChatGPT Desktop.
 
+## Установка как личный Desktop-плагин
+
+В корне проекта есть plugin.json и mcp.json. Они описывают локальный STDIO-сервер и его инструменты для плагина ChatGPT.
+
+1. Создайте локальный .env рядом с mcp_server.py и заполните MAILRU_EMAIL и MAILRU_APP_PASSWORD по образцу из .env.example.
+2. Установите зависимости в тот Python, который доступен ChatGPT Desktop: python -m pip install -r requirements.txt.
+3. Создайте ZIP проекта, включив исходники, manifests и .env.example. Исключите .env, .git, __pycache__ и .plugin-build.
+4. Импортируйте ZIP через Plugin Creator, затем установите личный плагин в ChatGPT Desktop.
+
+Локальные STDIO-плагины требуют, чтобы Python и зависимости были доступны на этом компьютере. Пароль приложения не включается в ZIP и не передаётся в ChatGPT.
+
 Пример записи в пользовательском config.toml (замените пути на свои):
 
 ~~~toml

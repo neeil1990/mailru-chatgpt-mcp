@@ -21,7 +21,9 @@ SMTP_HOST, SMTP_PORT = "smtp.mail.ru", 465
 
 def load_local_env():
     """Load simple KEY=VALUE pairs from .env without an extra dependency."""
-    env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    env_path = os.environ.get("MAILRU_ENV_FILE") or os.path.join(
+        os.path.dirname(os.path.abspath(__file__)), ".env"
+    )
     if not os.path.exists(env_path):
         return
     with open(env_path, encoding="utf-8") as env_file:

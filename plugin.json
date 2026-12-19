@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mailru-chatgpt-mcp",
+  "version": "0.1.2",
+  "description": "Локальный MCP-плагин для работы с почтой Mail.ru в ChatGPT Desktop.",
+  "author": {
+    "name": "neeil1990"
+  },
+  "repository": "https://github.com/neeil1990/mailru-chatgpt-mcp",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Почта Mail.ru",
+        "shortDescription": "Почта Mail.ru в ChatGPT",
+        "longDescription": "Ищите, читайте, отправляйте письма Mail.ru и перемещайте выбранные письма в Корзину. Сервер работает локально на вашем компьютере.",
+        "developerName": "neeil1990",
+        "capabilities": [],
+        "defaultPrompt": "Найди нужное письмо в моей почте Mail.ru."
+      }
+    }
+  }
+}
